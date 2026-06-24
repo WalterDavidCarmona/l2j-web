@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables - NEVER commit these
+.env
+backend/.env
+*.env
+
+# Uploads (user content)
+frontend/uploads/
+
+# Build artifacts
+frontend/assets/js/dist/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backups
+*.bak
+*.bak-*
